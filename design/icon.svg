@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 切り抜き枠にぴたりと収まるグラフの山 -->
+  <g id="background"><rect x="-176" y="-176" width="864" height="864" fill="#1850b5"/></g>
+  <g id="foreground" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#f4f8ff" stroke-width="24">
+    <path d="M148 316C216 316 212 208 256 208S296 316 364 316V364H148z" fill="#ffb23e" stroke="none"/>
+    <path d="M148 72V348Q148 364 164 364H440"/>
+    <path d="M72 148H348Q364 148 364 164V440"/>
+  </g>
+  <g id="foreground-small" display="none" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#f4f8ff" stroke-width="40">
+    <path d="M144 304C208 304 208 208 256 208S304 304 368 304V368H144z" fill="#ffb23e" stroke="none"/>
+    <path d="M144 48V368H464M48 144H368V464"/>
+  </g>
+</svg>

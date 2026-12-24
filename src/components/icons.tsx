@@ -19,15 +19,17 @@ function Icon({ size = 16, children }: { size?: number; children: ReactNode }) {
   )
 }
 
+/** App icon, simplified for small sizes. Source: design/icon.svg */
 export function Logo() {
   return (
-    <svg className="logo" width={34} height={34} viewBox="0 0 32 32" aria-hidden="true">
-      <rect x="1" y="1" width="30" height="30" rx="8" fill="var(--accent)" />
+    <svg className="logo" width={34} height={34} viewBox="0 0 512 512" aria-hidden="true">
+      <rect width="512" height="512" rx="112.64" fill="#1850b5" />
+      <path d="M144 304C208 304 208 208 256 208S304 304 368 304V368H144z" fill="#ffb23e" />
       <path
-        d="M11 6.5v15h14.5M6.5 11h15v14.5"
+        d="M144 48V368H464M48 144H368V464"
         fill="none"
-        stroke="#fff"
-        strokeWidth={2.2}
+        stroke="#f4f8ff"
+        strokeWidth={40}
         strokeLinecap="round"
         strokeLinejoin="round"
       />
